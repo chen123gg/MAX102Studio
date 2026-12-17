@@ -8,9 +8,9 @@
 
 | 文件 | 说明 |
 |---|---|
-| [`Xiaobaichen-MAX102Studio-Setup-1.2.0.exe`](Xiaobaichen-MAX102Studio-Setup-1.2.0.exe) | 安装包（按用户安装，含卸载器，署名 by 搞机小白尘） |
-| [`Xiaobaichen-MAX102Studio-1.2.0-portable.zip`](Xiaobaichen-MAX102Studio-1.2.0-portable.zip) | 绿色免安装版（解压后运行 `MAX102Studio.exe`） |
-| [`Xiaobaichen-MAX102Studio-v1.2.0-source.zip`](Xiaobaichen-MAX102Studio-v1.2.0-source.zip) | 完整应用源码、安装器源码、构建脚本、固件资料与最终文档快照 |
+| [`MAX102Studio-Setup-1.2.0.exe`](MAX102Studio-Setup-1.2.0.exe) | 安装包（按用户安装，含卸载器，署名 by 搞机小白尘） |
+| [`MAX102Studio-1.2.0-portable.zip`](MAX102Studio-1.2.0-portable.zip) | 绿色免安装版（解压后运行 `MAX102Studio.exe`） |
+| [`MAX102Studio-v1.2.0-source.zip`](MAX102Studio-v1.2.0-source.zip) | 完整应用源码、安装器源码、构建脚本、固件资料与最终文档快照 |
 | [`SHA256SUMS.txt`](SHA256SUMS.txt) | 发布文件校验值 |
 
 > 安装包、卸载器与程序均为本项目自行构建的未签名二进制；Windows SmartScreen 首次运行可能提示，请核对文件校验值后选择“更多信息 → 仍要运行”。
